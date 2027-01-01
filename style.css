@@ -1,4 +1,4 @@
-   :root {
+  :root {
   --bg: #FAF8F4;
   --panel: #F1EEE8;
   --panel-2: #EAE5DC;
@@ -67,11 +67,11 @@ h1 { font: 600 clamp(48px, 6.5vw, 82px)/.99 var(--font-display); letter-spacing:
 h2 { font: 500 clamp(34px, 4vw, 48px)/1.1 var(--font-display); letter-spacing: -.05em; }
 .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 100px; padding-bottom: 55px; border-bottom: 1px solid var(--line); }
 .about-lead { font: 500 24px/1.45 var(--font-display); max-width: 380px; color: #e6e8eb; }
-.about-detail p { color: #9da3ad; font-size: 13px; line-height: 1.9; margin-bottom: 15px; }
+.about-detail p { color: var(--muted); font-size: 13px; line-height: 1.9; margin-bottom: 15px; }
 .about-meta { display: flex; gap: 42px; margin-top: 35px; }
 .about-meta div { display: grid; gap: 8px; }
 .about-meta span { font-size: 8px; }
-.about-meta strong { font-size: 11px; font-weight: 500; color: #e4e7eb; }
+.about-meta strong { font-size: 11px; font-weight: 500; color: var(--text); }
 .focus-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .focus-card { min-height: 255px; background: linear-gradient(145deg, #14171c, #0e1013); border: 1px solid var(--line); padding: 25px; transition: transform .25s, border-color .25s; }
 .focus-card:hover { transform: translateY(-5px); border-color: rgba(210,220,235,.35); }
@@ -206,3 +206,6 @@ body { background: #FAF8F4; color: #382E27; }
 
 /* Readability refinement: darker text on light surfaces */
 .about-lead { color: #2B211B; }
+
+/* Match About metadata values to the same soft grey as the labels */
+.about-meta strong { color: var(--muted); }
